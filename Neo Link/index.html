@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Start your global education journey with NeoLink. We provide expert guidance on university admissions, visa support, and course selection for top international institutions.">
+    <title>NeoLink Education Center | Your Trusted Partner for Study Abroad & Global Placement</title>
+    
+    <style>
+        /* ========== CSS RESET & BASE STYLES ========== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-orange: #FF7F00;
+            --secondary-blue: #00BFFF;
+            --charcoal: #333333;
+            --light-grey: #F4F6F8;
+            --white: #FFFFFF;
+            --transition: all 0.3s ease;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen-Sans', 'Ubuntu', 'Cantarell', 'Helvetica Neue', sans-serif;
+            color: var(--charcoal);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        /* ========== TYPOGRAPHY ========== */
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            color: var(--charcoal);
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            margin-bottom: 1.2rem;
+            color: var(--charcoal);
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--charcoal);
+        }
+
+        p {
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+
+        /* ========== LAYOUT UTILITIES ========== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-alt {
+            background-color: var(--light-grey);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        /* ========== BUTTONS ========== */
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 6px;
+            cursor: pointer;
+            border: none;
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-orange);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: #e67300;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255, 127, 0, 0.3);
+        }
+
+        .btn-secondary {
+            background-color: var(--secondary-blue);
+            color: var(--white);
+        }
+
+        .btn-secondary:hover {
+            background-color: #00a8e6;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--primary-orange);
+            color: var(--primary-orange);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary-orange);
+            color: var(--white);
+        }
+
+        /* ========== HEADER & NAVIGATION ========== */
+        .header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-orange);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+        }
+
+        .nav-menu a {
+            font-weight: 500;
+            color: var(--charcoal);
+            position: relative;
+        }
+
+        .nav-menu a:hover {
+            color: var(--primary-orange);
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary-orange);
+            transition: width 0.3s ease;
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: var(--charcoal);
+        }
+
+        /* ========== HERO SECTION ========== */
+        .hero {
+            background: linear-gradient(135deg, var(--secondary-blue) 0%, var(--primary-orange) 100%);
+            color: var(--white);
+            padding: 120px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="40" fill="rgba(255,255,255,0.05)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.8;
+        }
+
+        .hero-image-placeholder {
+            margin-top: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 80px 20px;
+            border-radius: 12px;
+            font-style: italic;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        /* ========== CORE PILLARS ========== */
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .pillar-card {
+            background-color: var(--white);
+            padding: 40px 30px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+        }
+
+        .pillar-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .icon-placeholder {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-orange), var(--secondary-blue));
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: var(--white);
+        }
+
+        /* ========== TRUST SECTION ========== */
+        .trust-section {
+            text-align: center;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin: 50px 0;
+        }
+
+        .stat-item {
+            padding: 30px;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary-orange);
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            color: var(--charcoal);
+        }
+
+        .testimonial {
+            background-color: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            max-width: 800px;
+            margin: 40px auto 0;
+            font-style: italic;
+            position: relative;
+        }
+
+        .testimonial::before {
+            content: '"';
+            font-size: 5rem;
+            color: var(--secondary-blue);
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            opacity: 0.3;
+        }
+
+        .testimonial-text {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary-orange);
+            font-style: normal;
+        }
+
+        /* ========== PARTNERS SECTION ========== */
+        .partners-intro {
+            max-width: 900px;
+            margin: 0 auto 50px;
+            text-align: center;
+        }
+
+        .university-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .university-card {
+            background-color: var(--white);
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+            border-left: 4px solid var(--primary-orange);
+        }
+
+        .university-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .university-name {
+            color: var(--primary-orange);
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .university-location {
+            color: var(--secondary-blue);
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .university-highlight {
+            background-color: var(--light-grey);
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            display: inline-block;
+            margin: 10px 0;
+        }
+
+        .cta-strip {
+            background-color: var(--primary-orange);
+            color: var(--white);
+            padding: 50px 20px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .cta-strip h3 {
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+
+        /* ========== COURSES TABLE ========== */
+        .courses-intro {
+            max-width: 900px;
+            margin: 0 auto 40px;
+            text-align: center;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            margin-top: 40px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            border-radius: 12px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: var(--white);
+            min-width: 800px;
+        }
+
+        thead {
+            background-color: var(--primary-orange);
+            color: var(--white);
+        }
+
+        th {
+            padding: 18px 15px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        td {
+            padding: 18px 15px;
+            border-bottom: 1px solid var(--light-grey);
+        }
+
+        tbody tr:hover {
+            background-color: rgba(0, 191, 255, 0.05);
+        }
+
+        .table-note {
+            font-size: 0.9rem;
+            font-style: italic;
+            color: #666;
+            margin-top: 15px;
+        }
+
+        /* ========== ABOUT SECTION ========== */
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .about-story {
+            font-size: 1.15rem;
+            line-height: 1.9;
+            margin-bottom: 40px;
+        }
+
+        .process-steps {
+            margin-top: 50px;
+        }
+
+        .step {
+            background-color: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            display: flex;
+            gap: 25px;
+            align-items: flex-start;
+        }
+
+        .step-number {
+            background: linear-gradient(135deg, var(--primary-orange), var(--secondary-blue));
+            color: var(--white);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .step-content h4 {
+            color: var(--primary-orange);
+            margin-bottom: 10px;
+        }
+
+        .team-image-placeholder {
+            background-color: var(--light-grey);
+            padding: 80px 20px;
+            border-radius: 12px;
+            text-align: center;
+            font-style: italic;
+            color: #666;
+            margin: 40px 0;
+        }
+
+        /* ========== CONTACT SECTION ========== */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            margin-top: 50px;
+        }
+
+        .contact-info {
+            background-color: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .contact-method {
+            margin-bottom: 30px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid var(--light-grey);
+        }
+
+        .contact-method:last-child {
+            border-bottom: none;
+        }
+
+        .contact-method h4 {
+            color: var(--primary-orange);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .contact-form {
+            background-color: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--charcoal);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid var(--light-grey);
+            border-radius: 6px;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--secondary-blue);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .map-placeholder {
+            background-color: var(--light-grey);
+            padding: 60px 20px;
+            border-radius: 12px;
+            text-align: center;
+            font-style: italic;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        /* ========== FOOTER ========== */
+        .footer {
+            background-color: var(--charcoal);
+            color: var(--white);
+            padding: 50px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h4 {
+            color: var(--primary-orange);
+            margin-bottom: 15px;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.8;
+        }
+
+        .footer-section a:hover {
+            color: var(--secondary-blue);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* ========== RESPONSIVE DESIGN ========== */
+        @media (max-width: 768px) {
+            .mobile-toggle {
+                display: block;
+            }
+
+            .nav-menu {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background-color: var(--white);
+                flex-direction: column;
+                padding: 20px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+                display: none;
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .nav-menu li {
+                width: 100%;
+                text-align: center;
+                padding: 10px 0;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .section {
+                padding: 50px 0;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .pillars-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .university-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .btn {
+                padding: 12px 24px;
+                font-size: 0.95rem;
+            }
+
+            .stat-number {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ========== HEADER & NAVIGATION ========== -->
+    <header class="header" id="top">
+        <nav class="nav-container">
+            <div class="logo">
+                <!-- <img src="neolink-logo.png" alt="NeoLink Education Center Logo"> -->
+                <span class="logo-text">NeoLink</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#partners">Partners</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">☰</button>
+        </nav>
+    </header>
+
+    <!-- ========== HOME PAGE ========== -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Unlock Your Future: Your Global Education Journey Starts Here.</h1>
+            <p class="hero-subtitle">
+                We are the bridge between your academic dreams and reality. Get personalized guidance, simplified admissions, and access to world-class universities.
+            </p>
+            <a href="#contact" class="btn btn-primary">Find Your Dream University</a>
+            <div class="hero-image-placeholder">
+                <!-- Placeholder Image: Hero Banner - A diverse group of happy students walking on a modern university campus, looking upward and smiling. -->
+            </div>
+        </div>
+    </section>
+
+    <!-- THE NEOLINK PROMISE (3 CORE PILLARS) -->
+    <section class="section">
+        <div class="container">
+            <h2 class="text-center">The NeoLink Promise</h2>
+            <div class="pillars-grid">
+                <div class="pillar-card">
+                    <div class="icon-placeholder">🎓</div>
+                    <h3>Expert Guidance</h3>
+                    <p>Navigate the complex world of university admissions with confidence. Our advisors provide tailored strategies to maximize your acceptance chances.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="icon-placeholder">🌍</div>
+                    <h3>Global Network</h3>
+                    <p>Gain access to our extensive database of partner institutions. We secure the best global placement opportunities in the UK, USA, Canada, and Australia.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="icon-placeholder">✈️</div>
+                    <h3>Visa & Pre-Departure Support</h3>
+                    <p>From paperwork to packing your bags, we support you. We simplify the visa process so you can focus on your excitement, not the bureaucracy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL PROOF / TRUST SECTION -->
+    <section class="section section-alt trust-section">
+        <div class="container">
+            <h2>Trusted by Students, Respected by Universities.</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Successful Placements</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Partner Universities</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Visa Success Rate</div>
+                </div>
+            </div>
+            <div class="testimonial">
+                <p class="testimonial-text">
+                    "NeoLink made the impossible seem easy. They helped me find the perfect engineering course and guided me through every step of the visa process."
+                </p>
+                <p class="testimonial-author">— Sarah T., placed in University of Manchester.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PARTNER UNIVERSITIES PAGE ========== -->
+    <section id="partners" class="section">
+        <div class="container">
+            <div class="team-image-placeholder">
+                <!-- Placeholder Image: Header - A collage of iconic university buildings (e.g., Oxford architecture, modern Australian campus libs). -->
+            </div>
+            <h2 class="text-center">World-Class Education at Your Fingertips.</h2>
+            <div class="partners-intro">
+                <p>At NeoLink, we believe quality education knows no borders. We have curated a network of prestigious institutions to ensure you receive a recognized and transformative education. Whether you are looking for research-intensive universities or career-focused colleges, our university admissions team connects you with the best fit for your academic profile.</p>
+            </div>
+
+            <div class="university-grid">
+                <div class="university-card">
+                    <h3 class="university-name">University of Bristol</h3>
+                    <p class="university-location">📍 UK, Bristol</p>
+                    <span class="university-highlight">Russell Group Member</span>
+                    <p>A leading research university known for its innovative programs and vibrant student community in the heart of one of England's most dynamic cities.</p>
+                    <a href="#contact" class="btn btn-outline">View Courses & Details</a>
+                </div>
+
+                <div class="university-card">
+                    <h3 class="university-name">Monash University</h3>
+                    <p class="university-location">📍 Australia, Melbourne</p>
+                    <span class="university-highlight">Top 50 Global University</span>
+                    <p>Renowned for its business and engineering programs with a strong focus on global perspectives and industry connections.</p>
+                    <a href="#contact" class="btn btn-outline">View Courses & Details</a>
+                </div>
+
+                <div class="university-card">
+                    <h3 class="university-name">Humber College</h3>
+                    <p class="university-location">📍 Canada, Toronto</p>
+                    <span class="university-highlight">Career-Focused Programs</span>
+                    <p>Offers hands-on learning with strong ties to industry, perfect for students seeking practical skills and career readiness.</p>
+                    <a href="#contact" class="btn btn-outline">View Courses & Details</a>
+                </div>
+
+                <div class="university-card">
+                    <h3 class="university-name">Arizona State University</h3>
+                    <p class="university-location">📍 USA, Arizona</p>
+                    <span class="university-highlight">Innovation Leader</span>
+                    <p>America's most innovative university with cutting-edge research facilities and diverse academic programs.</p>
+                    <a href="#contact" class="btn btn-outline">View Courses & Details</a>
+                </div>
+
+                <div class="university-card">
+                    <h3 class="university-name">University of Leeds</h3>
+                    <p class="university-location">📍 UK, Leeds</p>
+                    <span class="university-highlight">Top 10 for Research</span>
+                    <p>A prestigious institution offering world-class teaching and research opportunities in a vibrant and multicultural city.</p>
+                    <a href="#contact" class="btn btn-outline">View Courses & Details</a>
+                </div>
+
+                <div class="university-card">
+                    <h3 class="university-name">University of Toronto</h3>
+                    <p class="university-location">📍 Canada, Toronto</p>
+                    <span class="university-highlight">Top 20 Worldwide</span>
+                    <p>Canada's leading university known for academic excellence and groundbreaking research across all disciplines.</p>
+                    <a href="#contact" class="btn btn-outline">View Courses & Details</a>
+                </div>
+            </div>
+
+            <div class="cta-strip">
+                <h3>Can't find what you're looking for?</h3>
+                <a href="#contact" class="btn btn-secondary">Speak to a Counselor</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== COURSES, INTAKES & FEES PAGE ========== -->
+    <section id="courses" class="section section-alt">
+        <div class="container">
+            <div class="team-image-placeholder">
+                <!-- Placeholder Image: Header - A student highlighting text in a textbook with a laptop open to a chart. -->
+            </div>
+            <h2 class="text-center">Find Your Future Program: Clear Costs & Dates.</h2>
+            <div class="courses-intro">
+                <p>Understanding tuition fees and intake cycles can be overwhelming. We have simplified the data to help you plan your budget and timeline effectively. As a premier education agency, NeoLink ensures you have transparent, up-to-date information on global placement costs and requirements before you apply.</p>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>University</th>
+                            <th>Course Name</th>
+                            <th>Next Intake</th>
+                            <th>Annual Tuition Fee (Est.)</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>University of Bristol</td>
+                            <td>BSc Computer Science</td>
+                            <td>Sept 2024</td>
+                            <td>£22,000 - £26,000 GBP</td>
+                            <td><a href="#contact" class="btn btn-primary">Enquire Now</a></td>
+                        </tr>
+                        <tr>
+                            <td>Monash University</td>
+                            <td>Master of Business (MBA)</td>
+                            <td>Feb 2025</td>
+                            <td>$45,000 - $50,000 AUD</td>
+                            <td><a href="#contact" class="btn btn-primary">Enquire Now</a></td>
+                        </tr>
+                        <tr>
+                            <td>Humber College</td>
+                            <td>Global Business Management</td>
+                            <td>Jan 2025</td>
+                            <td>$17,000 - $19,000 CAD</td>
+                            <td><a href="#contact" class="btn btn-primary">Enquire Now</a></td>
+                        </tr>
+                        <tr>
+                            <td>Arizona State Univ.</td>
+                            <td>BS Mechanical Engineering</td>
+                            <td>Aug 2024</td>
+                            <td>$32,000 - $35,000 USD</td>
+                            <td><a href="#contact" class="btn btn-primary">Enquire Now</a></td>
+                        </tr>
+                        <tr>
+                            <td>University of Leeds</td>
+                            <td>BA Digital Media</td>
+                            <td>Sept 2024</td>
+                            <td>£20,500 - £23,000 GBP</td>
+                            <td><a href="#contact" class="btn btn-primary">Enquire Now</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="table-note">*Note: Fees are estimates and subject to change based on university policies.</p>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT US PAGE ========== -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="text-center">The Link to Your Global Success.</h2>
+                
+                <div class="team-image-placeholder">
+                    <!-- Placeholder Image: The NeoLink Team - A photo of professional advisors sitting around a table discussing a student application. -->
+                </div>
+
+                <div class="about-story">
+                    <h3>Our Story</h3>
+                    <p>NeoLink was born from a simple realization: talent is universal, but opportunity is not always accessible. We saw too many brilliant students give up on their study abroad dreams because the process felt too complicated or expensive. We founded NeoLink to be the "missing link"—providing the clarity, honesty, and expertise needed to navigate international education. We don't just process applications; we build pathways to careers.</p>
+                </div>
+
+                <div class="process-steps">
+                    <h3 class="text-center">How We Work: The 3-Step Process</h3>
+                    <p class="text-center" style="margin-bottom: 40px;">We believe in keeping things simple. Here is how we get you from "Dreaming" to "Departing":</p>
+
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>Free Consultation & Strategy</h4>
+                            <p>We analyze your academic background and career goals to create a shortlist of universities where you have the highest chance of success.</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>Application Management</h4>
+                            <p>Our specialists handle the heavy lifting—editing SOPs, organizing transcripts, and submitting applications to ensure zero errors.</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>Visa & Pre-Departure</h4>
+                            <p>Once accepted, we guide you through the visa interview process and help you prepare for life in a new country.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT US PAGE ========== -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <h2 class="text-center">Ready to Start? Talk to an Advisor.</h2>
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 50px;">
+                Your future is waiting, and we are here to help you seize it. Whether you have a specific question about university admissions or just want to explore your options, fill out the form below or visit us. Our initial consultation is always free.
+            </p>
+
+            <div class="map-placeholder">
+                <!-- Placeholder Image: Split screen - Left side: A Google Map pin. Right side: A friendly receptionist smiling with a headset. -->
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    
+                    <div class="contact-method">
+                        <h4>📞 Call Us</h4>
+                        <p><strong>Immediate answers for urgent queries.</strong></p>
+                        <p>+1 (555) 123-4567</p>
+                        <p>Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+
+                    <div class="contact-method">
+                        <h4>📧 Email Us</h4>
+                        <p><strong>Send us your transcripts for a quick assessment.</strong></p>
+                        <p>admissions@neolinkedu.com</p>
+                    </div>
+
+                    <div class="contact-method">
+                        <h4>🏢 Visit Our Office</h4>
+                        <p><strong>Come in for a coffee and a chat.</strong></p>
+                        <p>123 Academic Avenue, Suite 400<br>
+                        City Center, Country</p>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="destination">Desired Study Destination *</label>
+                            <select id="destination" name="destination" required>
+                                <option value="">Select a country</option>
+                                <option value="uk">United Kingdom</option>
+                                <option value="usa">United States</option>
+                                <option value="canada">Canada</option>
+                                <option value="australia">Australia</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your academic goals and any questions you have..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About NeoLink</h4>
+                    <p>Your trusted partner for global education. We connect talented students with world-class universities and provide comprehensive support throughout your journey.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <p><a href="#home">Home</a></p>
+                    <p><a href="#partners">Partner Universities</a></p>
+                    <p><a href="#courses">Courses & Fees</a></p>
+                    <p><a href="#about">About Us</a></p>
+                    <p><a href="#contact">Contact</a></p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Information</h4>
+                    <p>📞 +1 (555) 123-4567</p>
+                    <p>📧 admissions@neolinkedu.com</p>
+                    <p>🏢 123 Academic Avenue, Suite 400<br>City Center, Country</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <p><a href="#">Privacy Policy</a></p>
+                    <p><a href="#">Terms of Service</a></p>
+                    <p><a href="#">Student Resources</a></p>
+                    <p><a href="#">FAQs</a></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 NeoLink Education Center. All rights reserved. | Empowering students worldwide.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== SIMPLE MOBILE MENU TOGGLE SCRIPT ========== -->
+    <script>
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        mobileToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Close menu when a link is clicked
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
